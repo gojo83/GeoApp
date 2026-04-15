@@ -1,0 +1,4 @@
+1. Major build errors:used the built in Gemini AI for fixing dependencies and build error
+2. Used AI on viewmodel package
+3. prject setup 
+4. layout xml files 
